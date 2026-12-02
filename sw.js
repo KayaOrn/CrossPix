@@ -1,5 +1,5 @@
 // sw.js Automatic cache version
-const CACHE_NAME = 'crosspix-v1795016559';
+const CACHE_NAME = 'crosspix-v1796185175';
 
 self.addEventListener('install', (e) => {
     e.waitUntil(
